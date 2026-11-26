@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p id="welcome"></p>
+    <h1>Lost & Found Portal</h1>
+
+    <div class="container">
+
+        <h2>Add Item</h2>
+
+        <input type="text" id="itemName" placeholder="Enter Item Name">
+
+        <input type="text" id="category" placeholder="Enter Category">
+
+        <input type="text" id="location" placeholder="Enter Location">
+
+        <select id="status">
+            <option value="Lost">Lost</option>
+            <option value="Found">Found</option>
+        </select>
+
+        <button onclick="addItem()">Add Item</button>
+
+        <!-- Add this part below the button -->
+
+        <h2>Item List</h2>
+
+        <table border="1" width="100%" id="itemTable">
+            <thead>
+                <tr>
+                    <th>Item Name</th>
+                    <th>Category</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
